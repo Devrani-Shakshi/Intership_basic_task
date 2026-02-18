@@ -1,0 +1,36 @@
+
+       header{
+            color: black;
+            background-color: rgb(202, 182, 158);
+            font-family: Lavishly;
+            font-size: 30px;
+            text-align: left;
+            margin-left: 5px;
+        }
+         footer{
+            color: black;
+            background-color: rgb(116, 155, 157);
+            font-family: 'Lavishly';
+            font-size: 30px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        tr:nth-child(even) {background-color: #90adaa;}
+        
+        tr:hover {background-color: rgb(46, 120, 123);}
+
+    td , tr ,th{
+         color: black;
+          padding: 20px;
+         margin: 20px;
+         font-family: macondo-regular;
+       
+    }
+    table{
+        width: 100%;
+        height: auto;
+         
+    }
+ 
+
+    

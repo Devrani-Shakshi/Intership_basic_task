@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/carousel/">
+<link href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Macondo&display=swap" rel="stylesheet">
+
+<link href="./dashboardstyle.css" rel="stylesheet" >
+</head>
+<body>
+<div class="card text-center">
+  <div class="card-header"> <h2 style="text-align: left; font-family:Macondo ;">Dashboard </h2> </div>
+  <div class="card-body">
+    <div class="row ">
+  <div class="col-md-3 bg-light">
+    <div class="container-fluid">
+      <p style="font-family:Lavishly  ; font-weight: 900; "> ERP </p>
+    </div>
+    <div style="overflow-y: auto; overflow-x: auto;" > 
+      <ul class="nav nav-tabs card-header-tabs d-flex justify-content-between flex-column ">
+         <li clss="nav-items "> <a class="nav-link active" aria-current="true" href="#"> Home</a></li>
+         <li clss="nav-items "> <a class="nav-link active" aria-current="true" href="#"> Dashboard</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Clients</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Upcoming Birthday</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Deals</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Log Activity </a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Sales Target</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Sales Performace </a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Activity Reports</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Settings</a></li>
+          <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Sales Reports</a></li>
+         <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Theme</a></li>
+          <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Policys</a></li>
+                    <li clss="nav-items"> <a class="nav-link active" aria-current="true" href="#"> Cookies Store</a></li>
+  
+        </ul>
+    </div>
+
+  <div class="moving container-fluid"> </div>
+ 
+ 
+  </div>
+<!-- part 2 -->
+  <div class="col-md-9">
+    <div class="tab-content" id="myVerticalTabContent">
+      <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+        <div  class="container-fluid bg-light m-3">
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">  
+      <div class="card-body">
+        <h5 class="card-title">All Customers</h5>
+        <p class="card-text">This  Card Content Details of All Customers ..</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">No of Trasactions </h5>
+        <p class="card-text"> This Card has No. of Trasaction ...</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Current/Ongoing </h5>
+        <p class="card-text">Content Incoming n ouut going </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Post Sales</h5>
+        <p class="card-text">This  content Sales Details and records</p>
+      </div>
+    </div>
+  </div>
+</div> 
+        </div>
+ <div class="card-header justify-content-between"> <button class="form-control " style="width: 20%; "> +Add Users</button> </div>
+ 
+        <div  class="container-fluid bg-light">
+          <form>
+  <div class="row border m-1">
+    <div class="col  ">
+      <label for="start" class="form-label"> Start Date</label>
+      <input type="date" class="form-control" id="start" value="start">
+    </div>
+    <div class="col m-1">
+       <label for="end" class="form-label"> End Date</label>
+      <input type="date" class="form-control" id="end" value="end">
+    </div>
+     <div class="col m-1">
+      <label for="status" class="form-label"> Enter Status </label>
+      <input type="Text" class="form-control" id="status" value="status">
+     </div>
+    <div class="w-100 m-3 border " ></div>
+    <div class="col m-1">
+      <label for="fruits">Choose a Country:</label><br>
+<select id="fruits" name="fruits" class="form-control">
+  <option value="apple">india</option>
+  <option value="banana">china</option>
+  <option value="cherry" selected>nepal</option>
+  <option value="grape">Us</option>
+</select>
+
+    </div>
+    <div class="col m-1">
+      <label for="fruits">Choose a State :</label><br>
+<select id="fruits" name="fruits" class="form-control">
+  <option value="apple">Gujarat</option>
+  <option value="banana">Uttrakhand</option>
+  <option value="cherry" selected>Goa</option>
+  <option value="grape">UP</option>
+</select>
+    </div>
+      <div class="col m-1">
+        <label for="fruits">Choose a Marketer:</label><br>
+<select id="fruits" name="fruits" class="form-control">
+  <option value="apple">m1</option>
+  <option value="banana">m2</option>
+  <option value="cherry" selected>m3</option>
+  <option value="grape">m4</option>
+</select>
+      </div>
+</div> 
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="card-footer text-body-secondary justify-content-end"> @CopyRight Shakshi </div> 
+<script src="https://code.jquery.com/jquery-3.5.1.js" integrity="sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=" crossorigin="anonymous"></script>
+</body>
+</html>

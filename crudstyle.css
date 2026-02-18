@@ -1,0 +1,135 @@
+  body{
+          background-image: url("https://media.istockphoto.com/id/923313924/vector/blue-background-turquoise-background.jpg?s=612x612&w=0&k=20&c=oivpuqYcnIOtwn76h9Jl3TNqDvgj4JxizuWiH2XaqQM=");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+          border: 2px solid black;
+          background-attachment: fixed;
+          height: 100vh;
+          margin: 0;
+        }
+    
+        .left{ 
+          margin-top: 12px;
+          border: 1px solid rgb(166, 191, 207);
+          background-color: rgb(26, 88, 107);   
+           height: 100%;
+          width: 100%;
+          box-shadow: 3px 3px 10px 10px lightblue;
+        }  
+        .right{ 
+         border: 1px solid rgb(166, 191, 207);
+          background-color: rgb(26, 88, 107);   
+           height: 100%;
+          width: 100%;
+          box-shadow: 3px 3px 10px 10px lightblue; 
+        }  
+         .middle{ 
+         border: 1px solid rgb(166, 191, 207);
+          background-color: rgb(26, 88, 107);   
+           height: 80%;
+           width: 40%;
+          box-shadow: 3px 3px 10px 10px lightblue; 
+          margin: 30%;
+        } 
+        .inside{ 
+         border: 1px solid rgb(166, 191, 207);
+         margin: 10px;
+          background-color: rgb(61, 130, 151);   
+           height: 98%;
+          width: 98%;
+          box-shadow: 3px 3px 10px 10px lightblue; 
+        } 
+        h4{
+            background-color: beige;
+            font-family:Lavishly ;
+            text-align: left;
+            
+        }
+        .card-header{
+            margin: 10px;
+        }  
+        img {
+        border-radius: 50%;
+        height:auto;
+        width: 10%;
+        position:absolute;
+        top :0;
+        right: 20px;
+        border: 1px solid black;
+} 
+tr:nth-child(even) {background-color: #90adaa;}
+        
+        tr:hover {background-color: rgb(46, 120, 123);}
+
+    td , tr ,th{
+         color: black;
+         border: 1PX solid black;
+          padding: 20px;
+         margin: 20px;
+         font-family: macondo-regular;
+       
+    }
+    table{
+        width: 100%;
+        height: auto;     
+    }
+
+     label , h6{
+          color: white;
+        }
+        .hello{
+            overflow-x: auto;
+        }
+        @media (hover:hover) {
+          button:hover{
+            background-color: rgb(11, 125, 178);
+            color: black;
+          }
+        }
+
+        @media (max-width:600px) {
+          .col-9{
+            width: 100%;
+          }
+          .col-3{
+            width: 100%;
+          }
+          .middle{
+            margin-top: 100%;
+          }
+
+        }
+        @media (max-width:700px) {
+          .col-9{
+            width: 100%;
+          }
+          .col-3{
+            width: 100%;
+          }
+          .middle{
+            margin-top: 100%;
+          }
+
+        }
+
+
+        @media (max-width:450px) {
+          .col-9{
+            width: 100%;  
+          }
+          .col-3{
+             width: 100%; 
+          }
+          .right{
+            width: 100%;
+            box-shadow: 3px 3px 5px 5px lightblue; 
+          }
+          .inside{
+            width: 100%;
+             }
+             .hello{
+              overflow-x: auto;
+             }
+        }
+

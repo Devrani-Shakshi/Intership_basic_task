@@ -1,0 +1,96 @@
+
+       body{
+          background-image: url("https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0zODAtMDIuanBn.jpg");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+          border: 2px solid black;
+          background-attachment: fixed;
+          height: 100vh;
+          margin: 0;
+        }
+        .login {
+          padding: 20px;   
+          border: 3px solid rgb(110, 12, 103);
+          background-color: rgb(60, 26, 107);   
+           height: 50%;
+          width: 50%;
+          box-shadow: 3px 3px 10px 10px lightblue;
+        }
+        label{
+          color: white;
+        }
+        .container{
+          display: flex;
+          justify-content: center;
+          align-items: center;        
+          height: 100vh;
+          overflow: hidden;
+          
+        }
+         p{
+          font-family: Macondo;
+          font-size: 1.5rem;
+          font-style: italic;
+          font-weight:600 ;
+          color: rgb(9, 9, 9);
+          text-align: center;
+          color: white;
+        }
+        a{
+          color: rgb(255, 255, 255);
+          font-family: Lavishly;
+          font-weight: 200;
+        }
+        button{
+          display: flex;
+          justify-content: center;
+          align-items:center ;
+          width: 20%;
+        }
+
+        h6{
+          color: white;
+        }
+           @media (max-width: 768px) {
+            .login{
+               height: 50%;
+               width: 70%;
+            }
+          }
+          @media (max-width: 800px) {
+            .login{
+               height: 40%;
+               width: 70%;
+            }
+          }
+            @media (max-width: 300px) {
+            .login{
+               height: 90%;
+               width: 80%;
+            }
+          }
+
+            @media (max-width: 400px) {
+            .login{
+               height: 50%;
+               width: 80%;
+            }
+          }
+
+            @media (max-width: 1020px){
+            .page{
+               height: 60%;
+               width: 60%;
+            }
+          }
+     @media (max-width: 1080px) {
+            .login{
+               height: 50%;
+               width: 60%;
+            }
+      
+    }
+
+
+       

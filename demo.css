@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lavishly' ;
+    box-sizing: border-box;
+
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh ;
+    background:  linear-gradient( 135deg , #405e9a , #4e085f);
+    padding: 10px;
+}
+
+.todoapp{
+    width: 100%;
+    max-width: 540px;
+    background-color: white;
+    margin: 100px  auto  20px;
+    padding: 40px  30px  70px ;
+    border-radius: 10px;
+
+}
+.todoapp h2{
+     color: #002765;
+     display: flex;
+     align-items: center;
+     margin-bottom: 20px;
+}
+
+.todoapp h2 img{
+    width: 40px;
+    margin-left: 10px ;
+}
+.row{
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-radius: 30px ;
+padding-left: 20px;
+margin-bottom: 25px;
+background-color: #edeef0;
+
+}
+input{
+     float: 1;
+     border:none ;
+     outline: none;
+     background: transparent;
+     padding: 10px;
+}
+button{
+    border: none;
+    padding: 16px  50px;
+    outline: none;
+    font-size:16px ;
+    cursor: pointer;
+    border-radius: 40px;
+    color:  white;
+    background-color: #b68580;
+}
+
+ .hello{
+    justify-content: space-between;
+    align-items: center;
+    background:  linear-gradient( 135deg , #d4a5ba , #eed3dd);
+}
+
+table{
+    border-radius: 20px;
+}
+
+.btnnn{
+    border: none;
+    padding: 15px  30px; 
+    outline: none;
+    font-size:16px ;
+    cursor: pointer;
+    border-radius: 40px;
+    color:  white;
+    background-color: #b68580;
+}
